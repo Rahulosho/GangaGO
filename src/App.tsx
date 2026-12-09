@@ -13,9 +13,10 @@ function App() {
       <Hero />
       <main>
         <HowItWorksCompact />
-        <CustomDestination />
         <Services />
         <Destinations />
+        <CustomDestination />
+
         <Policy />
       </main>
       <Contact />

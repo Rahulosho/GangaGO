@@ -1,8 +1,7 @@
 import { ArrowDown, MapPin, MessageCircle } from 'lucide-react';
 import { waLink } from '@/data/destinations';
 
-const HERO_PHOTO =
-  'https://imagehttps://images.pexels.com/photos/39080322/pexels-photo-39080322.jpegs.pexels.com/photos/28238704/pexels-photo-28238704.jpeg?auto=compress&cs=tinysrgb&w=1400';
+const HERO_PHOTO = '/src/public/images/hero.jpg';
 
 export default function Hero() {
   return (

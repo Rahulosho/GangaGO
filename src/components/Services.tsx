@@ -1,4 +1,5 @@
-import { ArrowRight, Flag, Mountain } from 'lucide-react';
+import { ArrowRight, Flag, MapIcon, Mountain } from 'lucide-react';
+import { MAPS_LIST_URL } from './Destinations';
 
 const SERVICES = [
   {
@@ -88,6 +89,30 @@ export default function Services() {
             </article>
           ))}
         </div>
+
+
+        <div
+          id="maps-list"
+          className="mt-12 flex flex-col sm:flex-row sm:items-center gap-4 rounded-3xl bg-forest-800 text-cream-50 p-6 sm:p-7"
+        >
+          <div className="flex-1">
+            <h3 className="font-display font-bold text-lg">Explore All Destinations on Map</h3>
+            <p className="mt-1.5 text-sm text-cream-50/85 leading-relaxed">
+              Discover all our destinations, explore their locations and plan your Rishikesh
+              journey.
+            </p>
+          </div>
+          <a
+            href={MAPS_LIST_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-cream-50 px-7 py-3.5 font-display font-bold text-sm text-charcoal hover:bg-cream-200 transition-colors"
+          >
+            <MapIcon className="h-4 w-4" />
+            EXPLORE ALL DESTINATIONS ON MAP
+          </a>
+        </div>
+
 
         <div className="mt-10 flex justify-center">
           <a

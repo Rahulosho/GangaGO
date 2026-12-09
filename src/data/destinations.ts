@@ -1,6 +1,6 @@
-export const WHATSAPP_NUMBER = '919315578877';
+export const WHATSAPP_NUMBER = '+91 9315578877';
 
-export const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`;
+export const WHATSAPP_LINK = `https://wa.me/919315578877?text=Hello%2C+I+would+like+to+book+a+scooter+drop.+Please+share+the+details.&utm_source=chatgpt.com`;
 
 export function waLink(message: string): string {
   return `${WHATSAPP_LINK}?text=${encodeURIComponent(message)}`;
@@ -27,7 +27,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Bharat Mandir',
     description: 'Rishikesh’s oldest temple, built by Adi Shankaracharya in the heart of the old town.',
     oneWay: 250,
-    photo: PEXELS('13473095', 'pexels-photo-13473095.jpeg'),
+    photo: '/src/public/images/bharat-mandir.jpg',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bharat+Mandir+Rishikesh',
   },
   {
@@ -35,7 +35,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Neelkanth Temple',
     description: 'A revered Shiva temple set deep in the forested hills, surrounded by mountain views.',
     oneWay: 1000,
-    photo: PEXELS('40047411', 'pexels-photo-40047411.jpeg'),
+    photo: '/src/public/images/neelkanth.webp',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Neelkanth+Mahadev+Temple+Rishikesh',
   },
   {
@@ -43,7 +43,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Neer Garh Waterfall',
     description: 'A refreshing multi-tier waterfall with shallow pools, a short walk from the road.',
     oneWay: 500,
-    photo: PEXELS('33719848', 'pexels-photo-33719848.jpeg'),
+    photo: '/src/public/images/neer-waterfall.jpg',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Neer+Garh+Waterfall+Rishikesh',
   },
   {
@@ -51,7 +51,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Kyarki',
     description: 'A quiet countryside village near Rishikesh, perfect for a peaceful half-day escape.',
     oneWay: 700,
-    photo: PEXELS('36908072', 'pexels-photo-36908072.jpeg'),
+    photo: '/src/public/images/kyarki.webp',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Kyarki+Uttarakhand',
   },
   {
@@ -59,7 +59,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Patna Waterfall',
     description: 'A hidden cascade reached by a scenic forest trek, with views over the Ganga valley.',
     oneWay: 500,
-    photo: PEXELS('33889675', 'pexels-photo-33889675.jpeg'),
+    photo: '/src/public/images/patna-waterfall.jpg',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Patna+Waterfall+Rishikesh',
   },
   {
@@ -67,7 +67,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Secret Waterfall',
     description: 'A local favourite tucked away from the crowds — our riders know exactly where to go.',
     oneWay: 500,
-    photo: PEXELS('16115291', 'pexels-photo-16115291.jpeg'),
+    photo: '/src/public/images/secret-waterfall.jpg',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Secret+Waterfall+Rishikesh',
   },
   {
@@ -75,7 +75,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Vashishta Gufa',
     description: 'A sacred riverside cave where ancient sages meditated, on the quiet road to Badrinath.',
     oneWay: 800,
-    photo: PEXELS('10620256', 'pexels-photo-10620256.jpeg'),
+    photo: '/src/public/images/vashishta-gufa.jpg',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Vashishta+Gufa+Rishikesh',
   },
   {
@@ -83,7 +83,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Kunjapuri Temple',
     description: 'A hilltop temple famous for sunrise views over the Himalayan peaks — go early!',
     oneWay: 1000,
-    photo: PEXELS('40011606', 'pexels-photo-40011606.jpeg'),
+    photo: '/src/public/images/kunjapuri.jpg',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Kunjapuri+Temple+Uttarakhand',
   },
   {
@@ -91,7 +91,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Market Area',
     description: 'The bustling main bazaar — street food, handicrafts and everything in between.',
     oneWay: 250,
-    photo: PEXELS('17693658', 'pexels-photo-17693658.jpeg'),
+    photo: '/src/public/images/market.webp',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Rishikesh+Market',
   },
   {
@@ -99,7 +99,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Triveni Ghat',
     description: 'Rishikesh’s most famous ghat — don’t miss the evening Ganga aarti by the river.',
     oneWay: 300,
-    photo: PEXELS('38044214', 'pexels-photo-38044214.jpeg'),
+    photo: '/src/public/images/triveni-ghat.jpg',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Triveni+Ghat+Rishikesh',
   },
   {
@@ -107,7 +107,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Rishikesh ISBT',
     description: 'The main bus stand — we’ll pick you up or drop you right at the entrance.',
     oneWay: 100,
-    photo: PEXELS('36123978', 'pexels-photo-36123978.jpeg'),
+    photo: '/src/public/images/isbt.jpg',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Rishikesh+ISBT+Bus+Stand',
   },
   {
@@ -123,7 +123,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Nepali Farm',
     description: 'A peaceful offbeat spot on the forest edge, loved for its calm and greenery.',
     oneWay: 700,
-    photo: PEXELS('36908076', 'pexels-photo-36908076.jpeg'),
+    photo: '/src/public/images/nepali.webp',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Nepali+Farm+Rishikesh',
   },
 ];

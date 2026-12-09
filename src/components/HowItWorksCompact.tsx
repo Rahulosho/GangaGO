@@ -5,19 +5,19 @@ const STEPS = [
     num: '01',
     icon: CalendarCheck,
     title: 'CHOOSE YOUR DESTINATION',
-    text: 'Browse our destinations, explore photographs and check scooter ride prices.',
+    text: 'Browse the destinations',
   },
   {
     num: '02',
     icon: MessageCircle,
     title: 'CONTACT US',
-    text: 'Contact us through WhatsApp to discuss your ride, availability and booking.',
+    text: 'Contact us through WhatsApp',
   },
   {
     num: '03',
     icon: Mountain,
     title: 'ENJOY THE JOURNEY',
-    text: 'Meet your local rider and explore Rishikesh on two wheels.',
+    text: 'Meet your local rider ',
   },
 ];
 
