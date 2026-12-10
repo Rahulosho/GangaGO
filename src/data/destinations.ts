@@ -1,3 +1,6 @@
+import bharatMandir from './assets/images/bharat-mandir.jpg';
+
+
 export const WHATSAPP_NUMBER = '+91 9315578877';
 
 export const WHATSAPP_LINK = `https://wa.me/919315578877?text=Hello%2C+I+would+like+to+book+a+scooter+drop.+Please+share+the+details.&utm_source=chatgpt.com`;
@@ -27,7 +30,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Bharat Mandir',
     description: 'Rishikesh’s oldest temple, built by Adi Shankaracharya in the heart of the old town.',
     oneWay: 250,
-    photo: '/src/public/bharat-mandir.jpg',
+    photo: bharatMandir,
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bharat+Mandir+Rishikesh',
   },
   {
