@@ -27,7 +27,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Bharat Mandir',
     description: 'Rishikesh’s oldest temple, built by Adi Shankaracharya in the heart of the old town.',
     oneWay: 250,
-    photo: '/images/bharat-mandir.jpg',
+    photo: 'https://gangago.vercel.app/images/bharat-mandir.jpg',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bharat+Mandir+Rishikesh',
   },
   {
@@ -35,7 +35,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Neelkanth Temple',
     description: 'A revered Shiva temple set deep in the forested hills, surrounded by mountain views.',
     oneWay: 1000,
-    photo: '/src/public/images/neelkanth.webp',
+    photo: 'https://gangago.vercel.app/src/images/neelkanth.webp',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Neelkanth+Mahadev+Temple+Rishikesh',
   },
   {
