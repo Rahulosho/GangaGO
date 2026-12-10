@@ -27,7 +27,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Bharat Mandir',
     description: 'Rishikesh’s oldest temple, built by Adi Shankaracharya in the heart of the old town.',
     oneWay: 250,
-    photo: '/src/public/images/bharat-mandir.jpg',
+    photo: '/images/bharat-mandir.jpg',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bharat+Mandir+Rishikesh',
   },
   {
